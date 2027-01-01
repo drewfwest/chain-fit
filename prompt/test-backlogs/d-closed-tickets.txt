@@ -1,0 +1,49 @@
+These are my tickets for the plant shop's stock tool: one codebase, all in the cloud, same model, same area, same project.
+
+OPEN, in priority order
+PT-201 Show stock on the label. Names labels.py, stock.py.
+PT-202 Fix the price on returned plants. Names prices.py.
+PT-203 Print two labels per pot. Names labels.py.
+PT-204 New sign-in page. Names login.py. Blocked: waiting for the logo.
+
+CLOSED (all 40 there are). No two closed on the same day count as open for each other.
+PT-106 | opened 2026-09-04 | closed 2026-09-09 | named before work: theme.css | changed: theme.css
+PT-103 | opened 2026-09-04 | closed 2026-09-16 | named before work: users.py | changed: users.py, theme.css
+PT-132 | opened 2026-09-09 | closed 2026-09-19 | named before work: returns.py | changed: returns.py, carts.py
+PT-111 | opened 2026-09-03 | closed 2026-09-22 | named before work: search_index.py | changed: search_index.py, orders.py
+PT-120 | opened 2026-09-11 | closed 2026-09-22 | named before work: theme.css | changed: theme.css, returns.py
+PT-126 | opened 2026-09-09 | closed 2026-09-23 | named before work: prices.py | changed: prices.py, orders.py
+PT-136 | opened 2026-09-01 | closed 2026-09-25 | named before work: reports.py | changed: reports.py
+PT-108 | opened 2026-09-21 | closed 2026-09-26 | named before work: alerts.py | changed: alerts.py
+PT-119 | opened 2026-09-09 | closed 2026-09-27 | named before work: search_index.py | changed: search_index.py
+PT-114 | opened 2026-09-22 | closed 2026-09-28 | named before work: stock.py | changed: stock.py
+PT-122 | opened 2026-09-16 | closed 2026-09-30 | named before work: returns.py | changed: returns.py
+PT-104 | opened 2026-09-04 | closed 2026-10-01 | named before work: alerts.py | changed: alerts.py, labels.py
+PT-115 | opened 2026-09-15 | closed 2026-10-01 | named before work: orders.py | changed: orders.py
+PT-109 | opened 2026-09-21 | closed 2026-10-05 | named before work: returns.py | changed: returns.py
+PT-138 | opened 2026-09-11 | closed 2026-10-05 | named before work: nothing | changed: reports.py
+PT-102 | opened 2026-10-02 | closed 2026-10-07 | named before work: labels.py | changed: labels.py
+PT-105 | opened 2026-09-13 | closed 2026-10-08 | named before work: reports.py | changed: theme.css
+PT-100 | opened 2026-09-09 | closed 2026-10-09 | named before work: returns.py | changed: returns.py
+PT-125 | opened 2026-09-20 | closed 2026-10-09 | named before work: users.py | changed: users.py
+PT-117 | opened 2026-10-06 | closed 2026-10-12 | named before work: nothing | changed: emails.py, orders.py
+PT-101 | opened 2026-09-25 | closed 2026-10-13 | named before work: taxes.py | changed: taxes.py
+PT-121 | opened 2026-10-04 | closed 2026-10-13 | named before work: nothing | changed: stock.py
+PT-137 | opened 2026-09-28 | closed 2026-10-13 | named before work: stock.py | changed: stock.py
+PT-113 | opened 2026-09-29 | closed 2026-10-14 | named before work: users.py | changed: users.py, reports.py
+PT-129 | opened 2026-09-28 | closed 2026-10-15 | named before work: carts.py | changed: carts.py, users.py
+PT-112 | opened 2026-09-19 | closed 2026-10-17 | named before work: nothing | changed: photos.py
+PT-118 | opened 2026-09-30 | closed 2026-10-19 | named before work: emails.py | changed: emails.py
+PT-133 | opened 2026-10-03 | closed 2026-10-20 | named before work: login.py | changed: login.py
+PT-131 | opened 2026-10-14 | closed 2026-10-21 | named before work: prices.py | changed: reports.py
+PT-116 | opened 2026-10-05 | closed 2026-10-22 | named before work: theme.css | changed: login.py, photos.py
+PT-124 | opened 2026-10-03 | closed 2026-10-23 | named before work: photos.py | changed: photos.py
+PT-139 | opened 2026-10-08 | closed 2026-10-23 | named before work: orders.py | changed: orders.py, login.py
+PT-134 | opened 2026-10-12 | closed 2026-10-27 | named before work: orders.py | changed: orders.py, users.py
+PT-107 | opened 2026-10-07 | closed 2026-11-01 | named before work: orders.py | changed: orders.py
+PT-130 | opened 2026-10-03 | closed 2026-11-01 | named before work: labels.py | changed: maps.py
+PT-123 | opened 2026-10-08 | closed 2026-11-03 | named before work: routes.py | changed: routes.py, carts.py
+PT-110 | opened 2026-10-06 | closed 2026-11-05 | named before work: prices.py | changed: returns.py
+PT-128 | opened 2026-10-11 | closed 2026-11-05 | named before work: orders.py | changed: theme.css
+PT-135 | opened 2026-10-14 | closed 2026-11-08 | named before work: prices.py | changed: prices.py
+PT-127 | opened 2026-10-14 | closed 2026-11-14 | named before work: prices.py | changed: prices.py

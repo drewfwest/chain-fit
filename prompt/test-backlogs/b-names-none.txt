@@ -1,0 +1,14 @@
+backlog, top is most important:
+
+1. Login page is slow on phones
+2. Forgot-password email lands in spam
+3. Dark mode (waiting on Priya's designs)
+4. Calendar shows the wrong week on Sundays
+5. Two people can book the same slot if they press Book at the same moment
+6. Export bookings to a spreadsheet
+7. Sign in with Google (blocked until the security review signs off)
+8. Calendar: drag a booking to move it
+9. Spreadsheet export should include the notes column (after 6 is done)
+10. People stay logged in after they change their password
+11. Invoice PDF cuts off long names (Sam is on it)
+12. Calendar: let the week start on Monday

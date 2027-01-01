@@ -1,0 +1,14 @@
+# Scores every rule on each proposed change. A stranger's rule is code, so this may only read the repo and holds no secret.
+name: Score
+on: [pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node score.js | tee -a "$GITHUB_STEP_SUMMARY"

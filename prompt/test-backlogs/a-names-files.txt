@@ -1,0 +1,14 @@
+Here is my backlog, most important first. Everything runs from the same AI project.
+
+FW-1 · web-shop · Cart total ignores the discount code. Changes src/cart/total.js. Cloud. Mid-size model. Area: checkout. Open.
+FW-2 · web-shop · Show the delivery date at checkout. Changes src/checkout/summary.js. Cloud. Mid-size model. Area: checkout. Open.
+FW-3 · ios-app · Send an alert when a plant ships. Changes ios/Push.swift. Needs the Mac with an iPhone plugged in. Strongest model. Area: notifications. Open.
+FW-4 · web-shop · Round the discount to whole cents. Changes src/cart/total.js and test/cart.test.js. Cloud. Small model. Area: checkout. Open.
+FW-5 · web-shop · Move to the new payment provider. Changes src/checkout/pay.js. Cloud. Strongest model. Area: checkout. Blocked: waiting for legal to answer.
+FW-6 · web-shop · Add a gift message. Changes src/checkout/summary.js. Cloud. Mid-size model. Area: checkout. Open.
+FW-7 · web-shop · Rank search results by what sells. Changes src/search/rank.js. Cloud. Strongest model. Area: search. Open.
+FW-8 · web-shop · Show tax on its own line. Changes src/cart/total.js. Cloud. Mid-size model. Area: checkout. In progress (Mia).
+FW-9 · ios-app · Opening an old order crashes the app. Changes ios/Orders.swift. Needs the Mac with an iPhone plugged in. Strongest model. Area: orders. Open.
+FW-10 · web-shop · Let search find common misspellings. Changes src/search/rank.js and src/search/synonyms.json. Cloud. Mid-size model. Area: search. Open.
+FW-11 · web-shop · Refund button in the order email. Changes src/email/order.js. Cloud. Mid-size model. Area: checkout. Open, after FW-5.
+FW-12 · ios-app · The badge stays after an alert is read. Changes ios/Push.swift. Needs the Mac with an iPhone plugged in. Mid-size model. Area: notifications. Open.
